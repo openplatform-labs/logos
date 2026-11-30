@@ -91033,6 +91033,19 @@
     ]
   },
   {
+    "name": "Pcloud",
+    "shortname": "pcloud",
+    "url": "",
+    "collection": "simple",
+    "source": "custom",
+    "files": [
+      {
+        "filename": "pcloud.svg",
+        "variant": "default"
+      }
+    ]
+  },
+  {
     "name": "PDF",
     "shortname": "pdf",
     "url": "https://www.adobe.com/acrobat.html",
