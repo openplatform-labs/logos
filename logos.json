@@ -88124,6 +88124,19 @@
     ]
   },
   {
+    "name": "Openfga Icon Color",
+    "shortname": "openfga-icon-color",
+    "url": "",
+    "collection": "simple",
+    "source": "custom",
+    "files": [
+      {
+        "filename": "openfga-icon-color-1.svg",
+        "variant": "default"
+      }
+    ]
+  },
+  {
     "name": "openFrameworks",
     "shortname": "openframeworks",
     "url": "https://openframeworks.cc/",
