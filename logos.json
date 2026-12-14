@@ -107098,6 +107098,19 @@
     ]
   },
   {
+    "name": "SFT Logo",
+    "shortname": "sftlogo",
+    "url": "",
+    "collection": "simple",
+    "source": "custom",
+    "files": [
+      {
+        "filename": "sftlogo.svg",
+        "variant": "default"
+      }
+    ]
+  },
+  {
     "name": "shadcn/ui",
     "shortname": "shadcn-ui",
     "url": "https://ui.shadcn.com/",
